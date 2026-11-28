@@ -54,9 +54,12 @@
         </a>
 
         <!-- Desktop Menu -->
-        <nav class="hidden md:flex items-center gap-5 font-medium text-sm text-slate-600">
+        <nav class="hidden md:flex items-center gap-4 lg:gap-5 font-medium text-sm text-slate-600">
           <a href="#event" class="hover:text-brand transition-colors">Event</a>
           <a href="#rundown" class="hover:text-brand transition-colors">Rundown</a>
+          <a href="#sertifikat" class="hover:text-emerald-700 transition-colors font-bold text-emerald-600 flex items-center gap-1">
+            <i class="fa-solid fa-certificate text-xs"></i> Sertifikat
+          </a>
           <a href="favorit.html" class="hover:text-brand transition-colors font-bold text-brand">Favorit</a>
           <a href="juri.html" class="hover:text-brand transition-colors font-bold text-brand">Juri</a>
           <a href="panitia.html" class="hover:text-brand transition-colors font-bold text-brand">Panitia</a>
@@ -91,6 +94,9 @@
           </a>
           <a href="#rundown" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2">
             Rundown & Lineup <i class="fa-solid fa-chevron-right text-xs text-slate-300"></i>
+          </a>
+          <a href="#sertifikat" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2 text-emerald-600">
+            <span><i class="fa-solid fa-certificate mr-2"></i> Download E-Sertifikat</span> <i class="fa-solid fa-chevron-right text-xs text-emerald-200"></i>
           </a>
           <a href="favorit.html" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2 text-rose-600">
             <span><i class="fa-brands fa-instagram mr-2"></i> Leaderboard Favorit</span> <i class="fa-solid fa-chevron-right text-xs text-rose-200"></i>
@@ -145,6 +151,9 @@
         </p>
 
         <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#sertifikat" class="px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-lg shadow-emerald-600/25 transition-all transform active:scale-95 flex items-center gap-2">
+            <i class="fa-solid fa-certificate"></i> Download E-Sertifikat
+          </a>
           <a href="tiket.html" class="px-7 py-3.5 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold shadow-lg shadow-brand/25 transition-all transform active:scale-95 flex items-center gap-2">
             <i class="fa-solid fa-ticket"></i> Beli Tiket Penonton
           </a>
@@ -171,8 +180,43 @@
       </div>
     </section>
 
+    <!-- E-SERTIFIKAT PESERTA SECTION -->
+    <section id="sertifikat" class="py-16 bg-emerald-50/40 border-y border-emerald-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+              <i class="fa-solid fa-award"></i> Arsip Digital Resmi
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Download E-Sertifikat Peserta</h2>
+            <p class="text-sm text-slate-600 mt-1">Pilih folder unit/sekolah Anda di bawah ini untuk mengunduh file sertifikat peserta melalui Google Drive.</p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-md shadow-emerald-600/20 transition-all inline-flex items-center justify-center gap-2 whitespace-nowrap">
+            <i class="fa-brands fa-google-drive text-base"></i> Buka Folder Utama Google Drive
+          </a>
+        </div>
+
+        <!-- Search Input untuk Filter Unit -->
+        <div class="mb-6 max-w-md">
+          <div class="relative">
+            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+              <i class="fa-solid fa-magnifying-glass text-sm"></i>
+            </span>
+            <input type="text" id="certSearchInput" placeholder="Cari nama sekolah atau unit..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 shadow-sm">
+          </div>
+        </div>
+
+        <!-- Daftar Folder Unit -->
+        <div id="certFolderGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+
+      </div>
+    </section>
+
     <!-- RUNDOWN ACARA -->
-    <section id="rundown" class="py-16 bg-white border-y border-slate-100">
+    <section id="rundown" class="py-16 bg-white border-b border-slate-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="text-center max-w-3xl mx-auto mb-10">
@@ -688,7 +732,7 @@
           <!-- Diisi otomatis oleh JavaScript -->
         </div>
 
-        <!-- Social Media Area (Diperbarui dengan flex-wrap untuk mencegah overflow di mobile) -->
+        <!-- Social Media Area -->
         <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-600">
           <div class="flex flex-wrap items-center gap-4 sm:gap-6">
             <a href="https://www.instagram.com/marco.community/" target="_blank" rel="noopener" class="hover:text-brand flex items-center gap-2">
@@ -782,6 +826,24 @@
       { name: "Ka Aning", role: "Verifikasi Tiket", phone: "+62 896-9121-9728" },
       { name: "Ka Yoga",  role: "Ketua Pelaksana", phone: "+62 812-7886-7221" }
     ];
+
+    const CERT_FOLDERS = [
+      { name: "TK Al - Ghony", url: "https://drive.google.com/drive/folders/1vg7042BGvzZU-pkeIBCPHpOOqA3bx8IB" },
+      { name: "TK Darul Adzkia", url: "https://drive.google.com/drive/folders/112twq2GP19x2gHEK_SS-1pPxVmwO0nWc" },
+      { name: "Drumband Nada Ukhuwah Al Hikmah", url: "https://drive.google.com/drive/folders/1ZqfaewHRUiHIeAdcsbQYdqeFtRtfFvnr" },
+      { name: "MB MI Al Ba'lawi", url: "https://drive.google.com/drive/folders/1JvFFEUmoCu4aIhvQ4EkXzX7Rioftq8_q" },
+      { name: "Gita Symphony Raudhatul Amal", url: "https://drive.google.com/drive/folders/1ji6A5_3kUUwfx1pPzbkBSZ_rvHd0eYCX" },
+      { name: "Gita Bahana Paranada", url: "https://drive.google.com/drive/folders/1XWl49gxtTuE357FOWbeogwXWCOYC8LpJ" },
+      { name: "SDN Telajung 02", url: "https://drive.google.com/drive/folders/1k7kPImwh_kDDuDw6nsXRByvb8S5GbQSx" },
+      { name: "MB Gita Fitri MI At Taqwa 28", url: "https://drive.google.com/drive/folders/11Y5-pClWiXIARK35kEWhR2OlAnUsM2hx" },
+      { name: "SDN Sukarukun 01", url: "https://drive.google.com/drive/folders/1ANBlLNfBcbuABfQxKKwUMA4GbP4AhDIs" },
+      { name: "SD Negeri Jatimulya 11", url: "https://drive.google.com/drive/folders/19WNUQY0xUFkjdIOQhVenpQlRrxL9DE11" },
+      { name: "SMP Marsudirini", url: "https://drive.google.com/drive/folders/1J8P1Sy4goaEOjuQbr4dya3fjDFNoJ_Sj" },
+      { name: "Gita Bahana Swara JSA", url: "https://drive.google.com/drive/folders/1yXDN5Fmunj25pUmOz_yUQCuhWI-fPUka" },
+      { name: "SMPN 1 Cibitung", url: "https://drive.google.com/drive/folders/1dTnsIv2HQrqIiGxT6LrMsqjOPCTFUgB5" },
+      { name: "Grand Symphony Annida", url: "https://drive.google.com/drive/folders/1aEkPg9RswPxPix3MByOhhwIc21IG2X3t" },
+      { name: "MB Taruna Wibawa Al Gazali Jonggol", url: "https://drive.google.com/drive/folders/1wcdG1ftpt83-jm33bTvME66dDTKdpnKQ" }
+    ];
     
     const EVENT_DATE = new Date(2026, 10, 22, 7, 0, 0).getTime(); // 22 Nov 2026
 
@@ -789,6 +851,41 @@
     const waUrl = (phone, text) => "https://wa.me/" + digits(phone) + (text ? "?text=" + encodeURIComponent(text) : "");
 
     document.getElementById("year").innerText = new Date().getFullYear();
+
+    // Render Sertifikat Folders
+    const certFolderGrid = document.getElementById("certFolderGrid");
+    const certSearchInput = document.getElementById("certSearchInput");
+
+    function renderCertFolders(filter = "") {
+      const keyword = filter.toLowerCase().trim();
+      const filtered = CERT_FOLDERS.filter(item => item.name.toLowerCase().includes(keyword));
+      
+      if (filtered.length === 0) {
+        certFolderGrid.innerHTML = `
+          <div class="col-span-full p-6 text-center bg-white rounded-xl border border-slate-200 text-sm text-slate-500">
+            Folder unit tidak ditemukan. Silakan cek langsung di <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" class="text-emerald-600 font-bold underline">Folder Utama Google Drive</a>.
+          </div>
+        `;
+        return;
+      }
+
+      certFolderGrid.innerHTML = filtered.map(item => `
+        <a href="${item.url}" target="_blank" rel="noopener" class="group p-4 rounded-xl bg-white border border-slate-200 hover:border-emerald-500 hover:shadow-md transition-all flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-lg bg-emerald-50 group-hover:bg-emerald-600 text-emerald-600 group-hover:text-white flex items-center justify-center flex-shrink-0 transition-colors">
+              <i class="fa-solid fa-folder-open text-sm"></i>
+            </div>
+            <span class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-emerald-700 truncate">${item.name}</span>
+          </div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-300 group-hover:text-emerald-600 flex-shrink-0"></i>
+        </a>
+      `).join("");
+    }
+
+    renderCertFolders();
+    if (certSearchInput) {
+      certSearchInput.addEventListener("input", (e) => renderCertFolders(e.target.value));
+    }
 
     const panitiaList = document.getElementById("panitiaList");
     panitiaList.innerHTML = CONTACTS.map(c => `
