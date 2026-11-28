@@ -13,11 +13,11 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <style>
-    /* Animasi untuk Akordeon FAQ */
+    /* Animasi untuk Akordeon */
     details > summary { list-style: none; }
     details > summary::-webkit-details-marker { display: none; }
-    details[open] summary ~ * { animation: sweep .3s ease-in-out; }
-    @keyframes sweep { 0% {opacity: 0; margin-top: -10px;} 100% {opacity: 1; margin-top: 0px;} }
+    details[open] summary ~ * { animation: sweep .25s ease-in-out; }
+    @keyframes sweep { 0% {opacity: 0; margin-top: -8px;} 100% {opacity: 1; margin-top: 0px;} }
   </style>
 
   <script>
@@ -182,34 +182,36 @@
 
     <!-- E-SERTIFIKAT PESERTA SECTION -->
     <section id="sertifikat" class="py-16 bg-emerald-50/40 border-y border-emerald-100">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
-              <i class="fa-solid fa-award"></i> Arsip Digital Resmi
+              <i class="fa-solid fa-award"></i> Sertifikat Per Peserta
             </div>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Download E-Sertifikat Peserta</h2>
-            <p class="text-sm text-slate-600 mt-1">Pilih folder unit/sekolah Anda di bawah ini untuk mengunduh file sertifikat peserta melalui Google Drive.</p>
+            <p class="text-sm text-slate-600 mt-1">Klik nama unit/sekolah untuk membuka daftar nama peserta dan mengunduh sertifikat masing-masing peserta.</p>
           </div>
-          <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-md shadow-emerald-600/20 transition-all inline-flex items-center justify-center gap-2 whitespace-nowrap">
-            <i class="fa-brands fa-google-drive text-base"></i> Buka Folder Utama Google Drive
+          <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold transition-all inline-flex items-center justify-center gap-2 whitespace-nowrap">
+            <i class="fa-brands fa-google-drive text-sm"></i> Arsip Drive Utama
           </a>
         </div>
 
-        <!-- Search Input untuk Filter Unit -->
-        <div class="mb-6 max-w-md">
-          <div class="relative">
+        <!-- Pencarian Unit atau Nama Peserta -->
+        <div class="mb-6">
+          <div class="relative max-w-lg">
             <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
               <i class="fa-solid fa-magnifying-glass text-sm"></i>
             </span>
-            <input type="text" id="certSearchInput" placeholder="Cari nama sekolah atau unit..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 shadow-sm">
+            <input type="text" id="certSearchInput" placeholder="Cari nama unit/sekolah atau nama peserta..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 shadow-sm">
           </div>
         </div>
 
-        <!-- Daftar Folder Unit -->
-        <div id="certFolderGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
-          <!-- Diisi otomatis oleh JavaScript -->
+        <!-- Daftar Akordeon Nama Unit -> Nama Peserta -->
+        <div id="certUnitList" class="space-y-3">
+          <div class="p-6 text-center bg-white rounded-2xl border border-slate-200 text-sm text-slate-500">
+            Memuat daftar unit dan sertifikat peserta...
+          </div>
         </div>
 
       </div>
@@ -827,24 +829,7 @@
       { name: "Ka Yoga",  role: "Ketua Pelaksana", phone: "+62 812-7886-7221" }
     ];
 
-    const CERT_FOLDERS = [
-      { name: "TK Al - Ghony", url: "https://drive.google.com/drive/folders/1vg7042BGvzZU-pkeIBCPHpOOqA3bx8IB" },
-      { name: "TK Darul Adzkia", url: "https://drive.google.com/drive/folders/112twq2GP19x2gHEK_SS-1pPxVmwO0nWc" },
-      { name: "Drumband Nada Ukhuwah Al Hikmah", url: "https://drive.google.com/drive/folders/1ZqfaewHRUiHIeAdcsbQYdqeFtRtfFvnr" },
-      { name: "MB MI Al Ba'lawi", url: "https://drive.google.com/drive/folders/1JvFFEUmoCu4aIhvQ4EkXzX7Rioftq8_q" },
-      { name: "Gita Symphony Raudhatul Amal", url: "https://drive.google.com/drive/folders/1ji6A5_3kUUwfx1pPzbkBSZ_rvHd0eYCX" },
-      { name: "Gita Bahana Paranada", url: "https://drive.google.com/drive/folders/1XWl49gxtTuE357FOWbeogwXWCOYC8LpJ" },
-      { name: "SDN Telajung 02", url: "https://drive.google.com/drive/folders/1k7kPImwh_kDDuDw6nsXRByvb8S5GbQSx" },
-      { name: "MB Gita Fitri MI At Taqwa 28", url: "https://drive.google.com/drive/folders/11Y5-pClWiXIARK35kEWhR2OlAnUsM2hx" },
-      { name: "SDN Sukarukun 01", url: "https://drive.google.com/drive/folders/1ANBlLNfBcbuABfQxKKwUMA4GbP4AhDIs" },
-      { name: "SD Negeri Jatimulya 11", url: "https://drive.google.com/drive/folders/19WNUQY0xUFkjdIOQhVenpQlRrxL9DE11" },
-      { name: "SMP Marsudirini", url: "https://drive.google.com/drive/folders/1J8P1Sy4goaEOjuQbr4dya3fjDFNoJ_Sj" },
-      { name: "Gita Bahana Swara JSA", url: "https://drive.google.com/drive/folders/1yXDN5Fmunj25pUmOz_yUQCuhWI-fPUka" },
-      { name: "SMPN 1 Cibitung", url: "https://drive.google.com/drive/folders/1dTnsIv2HQrqIiGxT6LrMsqjOPCTFUgB5" },
-      { name: "Grand Symphony Annida", url: "https://drive.google.com/drive/folders/1aEkPg9RswPxPix3MByOhhwIc21IG2X3t" },
-      { name: "MB Taruna Wibawa Al Gazali Jonggol", url: "https://drive.google.com/drive/folders/1wcdG1ftpt83-jm33bTvME66dDTKdpnKQ" }
-    ];
-    
+    let CERT_UNITS = [];
     const EVENT_DATE = new Date(2026, 10, 22, 7, 0, 0).getTime(); // 22 Nov 2026
 
     const digits = p => p.replace(/\D/g, "");
@@ -852,39 +837,100 @@
 
     document.getElementById("year").innerText = new Date().getFullYear();
 
-    // Render Sertifikat Folders
-    const certFolderGrid = document.getElementById("certFolderGrid");
+    // Render Akordeon Unit -> Daftar Peserta
+    const certUnitList = document.getElementById("certUnitList");
     const certSearchInput = document.getElementById("certSearchInput");
 
-    function renderCertFolders(filter = "") {
+    function renderCertUnits(filter = "") {
       const keyword = filter.toLowerCase().trim();
-      const filtered = CERT_FOLDERS.filter(item => item.name.toLowerCase().includes(keyword));
-      
-      if (filtered.length === 0) {
-        certFolderGrid.innerHTML = `
-          <div class="col-span-full p-6 text-center bg-white rounded-xl border border-slate-200 text-sm text-slate-500">
-            Folder unit tidak ditemukan. Silakan cek langsung di <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" class="text-emerald-600 font-bold underline">Folder Utama Google Drive</a>.
+
+      const results = CERT_UNITS.map(u => {
+        const unitLabel = String(u.unit || "").trim();
+        const divisiLabel = String(u.divisi || "").trim();
+        const unitMatch = unitLabel.toLowerCase().includes(keyword) || divisiLabel.toLowerCase().includes(keyword);
+        const participants = Array.isArray(u.participants) ? u.participants : [];
+        const matchedParticipants = keyword
+          ? participants.filter(p => String(p.name || "").toLowerCase().includes(keyword) || unitMatch)
+          : participants;
+
+        return {
+          unit: unitLabel,
+          divisi: divisiLabel,
+          displayParticipants: matchedParticipants,
+          shouldOpen: Boolean(keyword) && matchedParticipants.length > 0
+        };
+      }).filter(u => u.displayParticipants.length > 0);
+
+      if (results.length === 0) {
+        certUnitList.innerHTML = `
+          <div class="p-6 text-center bg-white rounded-2xl border border-slate-200 text-sm text-slate-500">
+            Nama unit atau peserta tidak ditemukan. Coba kata kunci lain atau buka <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" class="text-emerald-600 font-bold underline">Arsip Drive Utama</a>.
           </div>
         `;
         return;
       }
 
-      certFolderGrid.innerHTML = filtered.map(item => `
-        <a href="${item.url}" target="_blank" rel="noopener" class="group p-4 rounded-xl bg-white border border-slate-200 hover:border-emerald-500 hover:shadow-md transition-all flex items-center justify-between gap-3">
-          <div class="flex items-center gap-3 min-w-0">
-            <div class="w-9 h-9 rounded-lg bg-emerald-50 group-hover:bg-emerald-600 text-emerald-600 group-hover:text-white flex items-center justify-center flex-shrink-0 transition-colors">
-              <i class="fa-solid fa-folder-open text-sm"></i>
+      certUnitList.innerHTML = results.map(u => {
+        const metaText = u.divisi
+          ? `${u.divisi} &middot; ${u.displayParticipants.length} Peserta`
+          : `${u.displayParticipants.length} Peserta`;
+
+        return `
+          <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden" ${u.shouldOpen ? "open" : ""}>
+            <summary class="flex items-center justify-between gap-4 p-4 sm:p-5 cursor-pointer list-none hover:bg-emerald-50/40 transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-school text-sm"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 truncate">${u.unit}</h3>
+                  <p class="text-[11px] font-semibold text-slate-500">${metaText}</p>
+                </div>
+              </div>
+              <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-600 flex items-center justify-center flex-shrink-0 transition-transform group-open:rotate-180">
+                <i class="fa-solid fa-chevron-down text-xs"></i>
+              </span>
+            </summary>
+
+            <div class="px-4 sm:px-5 pb-4 pt-2 border-t border-slate-100 bg-slate-50/60">
+              <ul class="divide-y divide-slate-200/70">
+                ${u.displayParticipants.map((p, idx) => `
+                  <li class="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="text-xs font-bold text-slate-400 w-5 text-right flex-shrink-0">${idx + 1}.</span>
+                      <span class="text-xs sm:text-sm font-bold text-slate-800 truncate">${p.name}</span>
+                    </div>
+                    <a href="${encodeURI(p.url || "#")}" download="${p.filename || ""}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold inline-flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap self-start sm:self-auto">
+                      <i class="fa-solid fa-download"></i> Download Sertifikat
+                    </a>
+                  </li>
+                `).join("")}
+              </ul>
             </div>
-            <span class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-emerald-700 truncate">${item.name}</span>
-          </div>
-          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-300 group-hover:text-emerald-600 flex-shrink-0"></i>
-        </a>
-      `).join("");
+          </details>
+        `;
+      }).join("");
     }
 
-    renderCertFolders();
+    async function loadCertificates() {
+      try {
+        const res = await fetch("sertifikat/data.json?v=" + Date.now());
+        if (!res.ok) throw new Error("Gagal memuat sertifikat/data.json");
+        const data = await res.json();
+        CERT_UNITS = Array.isArray(data) ? data : [];
+        renderCertUnits(certSearchInput ? certSearchInput.value : "");
+      } catch (err) {
+        certUnitList.innerHTML = `
+          <div class="p-6 text-center bg-white rounded-2xl border border-rose-200 text-sm text-rose-600">
+            Data sertifikat belum dapat dimuat. Pastikan file <code class="font-mono">sertifikat/data.json</code> sudah tersedia dan website dibuka lewat server/hosting.
+          </div>
+        `;
+      }
+    }
+
+    loadCertificates();
     if (certSearchInput) {
-      certSearchInput.addEventListener("input", (e) => renderCertFolders(e.target.value));
+      certSearchInput.addEventListener("input", (e) => renderCertUnits(e.target.value));
     }
 
     const panitiaList = document.getElementById("panitiaList");
