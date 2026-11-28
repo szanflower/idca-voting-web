@@ -316,7 +316,7 @@
                     <tr class="hover:bg-white transition-colors">
                       <td class="py-2 px-1 text-center font-bold text-brand">1</td>
                       <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.00 - 10.10</td>
-                      <td class="py-2 px-2 font-bold text-slate-900">SDIT Al - Hikmah</td>
+                      <td class="py-2.5 px-2 font-bold text-slate-900">SDIT Al - Hikmah</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
                       <td class="py-2 px-1 text-center font-bold text-brand">2</td>
@@ -837,6 +837,27 @@
 
     document.getElementById("year").innerText = new Date().getFullYear();
 
+    // Merapikan nama tampilan unit dari slug folder (contoh: "grand-symphony-annida" -> "Grand Symphony Annida")
+    const UPPER_WORDS = new Set(["mb", "sdn", "sd", "smpn", "smp", "tk", "mi", "mts", "sma", "smk", "jsa"]);
+
+    function formatUnitDisplayName(rawUnit) {
+      const cleaned = String(rawUnit || "")
+        .replace(/[-_]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if (!cleaned) return "";
+
+      return cleaned
+        .split(" ")
+        .map(word => {
+          const lower = word.toLowerCase();
+          if (UPPER_WORDS.has(lower)) return lower.toUpperCase();
+          return lower.charAt(0).toUpperCase() + lower.slice(1);
+        })
+        .join(" ");
+    }
+
     // Render Akordeon Unit -> Daftar Peserta
     const certUnitList = document.getElementById("certUnitList");
     const certSearchInput = document.getElementById("certSearchInput");
@@ -845,9 +866,14 @@
       const keyword = filter.toLowerCase().trim();
 
       const results = CERT_UNITS.map(u => {
-        const unitLabel = String(u.unit || "").trim();
+        const rawUnit = String(u.unit || "").trim();
+        const unitLabel = formatUnitDisplayName(rawUnit);
         const divisiLabel = String(u.divisi || "").trim();
-        const unitMatch = unitLabel.toLowerCase().includes(keyword) || divisiLabel.toLowerCase().includes(keyword);
+        const unitMatch =
+          unitLabel.toLowerCase().includes(keyword) ||
+          rawUnit.toLowerCase().includes(keyword) ||
+          divisiLabel.toLowerCase().includes(keyword);
+
         const participants = Array.isArray(u.participants) ? u.participants : [];
         const matchedParticipants = keyword
           ? participants.filter(p => String(p.name || "").toLowerCase().includes(keyword) || unitMatch)
