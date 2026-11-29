@@ -55,11 +55,13 @@
 
         <!-- Desktop Menu -->
         <nav class="hidden md:flex items-center gap-4 lg:gap-5 font-medium text-sm text-slate-600">
-          <a href="#event" class="hover:text-brand transition-colors">Event</a>
-          <a href="#rundown" class="hover:text-brand transition-colors">Rundown</a>
+          <a href="#juara" class="hover:text-amber-700 transition-colors font-bold text-amber-600 flex items-center gap-1">
+            <i class="fa-solid fa-trophy text-xs"></i> Hasil Juara
+          </a>
           <a href="#sertifikat" class="hover:text-emerald-700 transition-colors font-bold text-emerald-600 flex items-center gap-1">
             <i class="fa-solid fa-certificate text-xs"></i> Sertifikat
           </a>
+          <a href="#rundown" class="hover:text-brand transition-colors">Rundown</a>
           <a href="favorit.html" class="hover:text-brand transition-colors font-bold text-brand">Favorit</a>
           <a href="juri.html" class="hover:text-brand transition-colors font-bold text-brand">Juri</a>
           <a href="panitia.html" class="hover:text-brand transition-colors font-bold text-brand">Panitia</a>
@@ -89,14 +91,14 @@
       <!-- MOBILE MENU DROPDOWN -->
       <div id="mobileMenu" class="hidden md:hidden absolute left-0 right-0 top-20 bg-white border-b border-slate-100 shadow-xl px-4 py-6 z-40">
         <nav class="flex flex-col gap-4 text-base font-bold text-slate-700">
-          <a href="#event" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2">
-            Tentang Event <i class="fa-solid fa-chevron-right text-xs text-slate-300"></i>
-          </a>
-          <a href="#rundown" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2">
-            Rundown & Lineup <i class="fa-solid fa-chevron-right text-xs text-slate-300"></i>
+          <a href="#juara" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2 text-amber-600">
+            <span><i class="fa-solid fa-trophy mr-2"></i> Hasil & Urutan Juara</span> <i class="fa-solid fa-chevron-right text-xs text-amber-300"></i>
           </a>
           <a href="#sertifikat" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2 text-emerald-600">
             <span><i class="fa-solid fa-certificate mr-2"></i> Download E-Sertifikat</span> <i class="fa-solid fa-chevron-right text-xs text-emerald-200"></i>
+          </a>
+          <a href="#rundown" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2">
+            Rundown & Lineup <i class="fa-solid fa-chevron-right text-xs text-slate-300"></i>
           </a>
           <a href="favorit.html" class="mobile-link flex items-center justify-between border-b border-slate-50 pb-2 text-rose-600">
             <span><i class="fa-brands fa-instagram mr-2"></i> Leaderboard Favorit</span> <i class="fa-solid fa-chevron-right text-xs text-rose-200"></i>
@@ -135,8 +137,8 @@
     <section id="beranda" class="relative bg-gradient-to-b from-brand-subtle/70 via-white to-slate-50 pt-16 pb-20 overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 text-brand text-xs font-bold tracking-wide uppercase mb-6">
-          <i class="fa-solid fa-trophy text-xs"></i> Kejuaraan Marching Band Resmi IDCA Kab. Bekasi
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold tracking-wide uppercase mb-6">
+          <i class="fa-solid fa-circle-check text-xs"></i> Event Selesai &middot; 22 November 2026 &middot; Go! Wet Waterpark Bekasi
         </div>
 
         <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto">
@@ -147,41 +149,60 @@
         </p>
 
         <p class="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
-          Minggu, 22 November 2026 di <b>Go Wet! Waterpark Grand Wisata</b>. Arena unjuk kebolehan, musikalitas, dan sportivitas ensemble terbaik.
+          Terima kasih atas partisipasi seluruh unit dan kontingen di <b>Go! Wet Waterpark Grand Wisata Bekasi</b>. Lihat urutan juara resmi per divisi dan unduh e-sertifikat peserta.
         </p>
 
         <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#juara" class="px-7 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold shadow-lg shadow-amber-500/25 transition-all transform active:scale-95 flex items-center gap-2">
+            <i class="fa-solid fa-trophy"></i> Lihat Urutan Juara
+          </a>
           <a href="#sertifikat" class="px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-lg shadow-emerald-600/25 transition-all transform active:scale-95 flex items-center gap-2">
             <i class="fa-solid fa-certificate"></i> Download E-Sertifikat
           </a>
-          <a href="tiket.html" class="px-7 py-3.5 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold shadow-lg shadow-brand/25 transition-all transform active:scale-95 flex items-center gap-2">
-            <i class="fa-solid fa-ticket"></i> Beli Tiket Penonton
-          </a>
-          <a href="https://smestajilid7.netlify.app" target="_blank" rel="noopener" class="px-7 py-3.5 rounded-xl bg-white border border-slate-200 hover:border-brand text-slate-700 font-semibold shadow-sm transition-all flex items-center gap-2">
-            <i class="fa-solid fa-users text-brand"></i> Daftarkan Tim
+          <a href="https://drive.google.com/drive/folders/15SlDyy1gzVY0BmKO3MVPgt7BE5w8po8H?usp=sharing" target="_blank" rel="noopener" class="px-7 py-3.5 rounded-xl bg-white border border-slate-200 hover:border-brand text-slate-700 font-semibold shadow-sm transition-all flex items-center gap-2">
+            <i class="fa-brands fa-google-drive text-brand"></i> Arsip Drive
           </a>
         </div>
 
         <div id="kategori" class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-3xl mx-auto">
-          <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-center justify-center gap-3">
+          <a href="#juara" class="p-4 rounded-xl bg-white border border-slate-200/80 hover:border-amber-400 shadow-sm flex items-center justify-center gap-3 transition-colors">
             <i class="fa-solid fa-child text-brand text-lg"></i>
-            <span class="text-sm font-bold text-slate-800 uppercase">Kindergarten Class</span>
-          </div>
-          <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-center justify-center gap-3">
+            <span class="text-sm font-bold text-slate-800 uppercase">Kindergarten</span>
+          </a>
+          <a href="#juara" class="p-4 rounded-xl bg-white border border-slate-200/80 hover:border-amber-400 shadow-sm flex items-center justify-center gap-3 transition-colors">
             <i class="fa-solid fa-graduation-cap text-brand text-lg"></i>
-            <span class="text-sm font-bold text-slate-800 uppercase">Junior Class</span>
-          </div>
-          <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm flex items-center justify-center gap-3">
+            <span class="text-sm font-bold text-slate-800 uppercase">Elementary</span>
+          </a>
+          <a href="#juara" class="p-4 rounded-xl bg-white border border-slate-200/80 hover:border-amber-400 shadow-sm flex items-center justify-center gap-3 transition-colors">
             <i class="fa-solid fa-award text-brand text-lg"></i>
-            <span class="text-sm font-bold text-slate-800 uppercase">Senior Class</span>
+            <span class="text-sm font-bold text-slate-800 uppercase">Senior</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HASIL & URUTAN JUARA (FINAL RANK) -->
+    <section id="juara" class="py-16 bg-amber-50/40 border-y border-amber-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+            <i class="fa-solid fa-trophy"></i> Pengumuman Resmi Final Rank
           </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Urutan Juara Per Divisi</h2>
+          <p class="text-sm text-slate-600 mt-2">Rekap peringkat akhir (Final Rank) SoundSport SMESTA 7 pada 22 November 2026 di Go! Wet Waterpark Bekasi.</p>
+        </div>
+
+        <div id="finalRankGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+          <!-- Diisi otomatis oleh JavaScript dari data FINAL RANK -->
         </div>
 
       </div>
     </section>
 
     <!-- E-SERTIFIKAT PESERTA SECTION -->
-    <section id="sertifikat" class="py-16 bg-emerald-50/40 border-y border-emerald-100">
+    <section id="sertifikat" class="py-16 bg-emerald-50/40 border-b border-emerald-100">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
@@ -314,63 +335,63 @@
                   </thead>
                   <tbody class="divide-y divide-slate-200/60 font-medium">
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">1</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.00 - 10.10</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">1</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.00 - 10.10</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDIT Al - Hikmah</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">2</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.10 - 10.20</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">2</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.10 - 10.20</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">MI Baitussalam</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">3</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.20 - 10.30</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">3</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.20 - 10.30</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">MI Al Ba'lawi</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">4</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.30 - 10.40</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">4</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.30 - 10.40</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">MI Raudhatul Amal</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">5</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.40 - 10.50</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">5</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.40 - 10.50</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">Gita Bahana Paranada</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">6</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">10.50 - 11.00</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">6</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">10.50 - 11.00</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDN Telajung 02</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">7</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.00 - 11.10</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">7</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.00 - 11.10</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDN Sukadami 01</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">8</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.10 - 11.20</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">8</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.10 - 11.20</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">MB Gita Fitri 28</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">9</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.20 - 11.30</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">9</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.20 - 11.30</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDN Sukarukun 01</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">10</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.30 - 11.40</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">10</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.30 - 11.40</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDN Jatimulya 11</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">11</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.40 - 11.50</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">11</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.40 - 11.50</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">MI Attaqwa 24</td>
                     </tr>
                     <tr class="hover:bg-white transition-colors">
-                      <td class="py-2 px-1 text-center font-bold text-brand">12</td>
-                      <td class="py-2 px-2 text-slate-500 whitespace-nowrap">11.50 - 12.00</td>
+                      <td class="py-2.5 px-1 text-center font-bold text-brand">12</td>
+                      <td class="py-2.5 px-2 text-slate-500 whitespace-nowrap">11.50 - 12.00</td>
                       <td class="py-2.5 px-2 font-bold text-slate-900">SDN 1 Ciangsana</td>
                     </tr>
                   </tbody>
@@ -459,61 +480,17 @@
       </div>
     </section>
 
-    <!-- COUNTDOWN SECTION -->
-    <section id="countdown" class="py-14 bg-slate-50 border-y border-slate-100">
-      <div class="max-w-5xl mx-auto px-4 text-center">
-        
-        <h2 class="text-xs font-bold uppercase tracking-widest text-brand mb-1">Hitung Mundur</h2>
-        <p class="text-xl sm:text-2xl font-black text-slate-900 mb-6">Menuju Pelaksanaan SMESTA 7 (22 Nov 2026)</p>
-
-        <div class="grid grid-cols-4 gap-3 sm:gap-6 max-w-2xl mx-auto mb-10">
-          <div class="bg-white border border-slate-200/70 rounded-2xl p-4 sm:p-5 shadow-sm">
-            <span id="days" class="block text-2xl sm:text-5xl font-black text-brand">00</span>
-            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1 block">Hari</span>
-          </div>
-          <div class="bg-white border border-slate-200/70 rounded-2xl p-4 sm:p-5 shadow-sm">
-            <span id="hours" class="block text-2xl sm:text-5xl font-black text-brand">00</span>
-            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1 block">Jam</span>
-          </div>
-          <div class="bg-white border border-slate-200/70 rounded-2xl p-4 sm:p-5 shadow-sm">
-            <span id="minutes" class="block text-2xl sm:text-5xl font-black text-brand">00</span>
-            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1 block">Menit</span>
-          </div>
-          <div class="bg-white border border-slate-200/70 rounded-2xl p-4 sm:p-5 shadow-sm">
-            <span id="seconds" class="block text-2xl sm:text-5xl font-black text-brand">00</span>
-            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1 block">Detik</span>
-          </div>
-        </div>
-
-        <div class="max-w-xl mx-auto p-4 rounded-xl bg-white border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-left shadow-sm">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-lg flex-shrink-0">
-              <i class="fa-solid fa-circle-check"></i>
-            </div>
-            <div>
-              <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Technical Meeting</p>
-              <p class="text-sm font-extrabold text-slate-800">Minggu, 08 Nov 2026 &middot; 13:00 WIB</p>
-            </div>
-          </div>
-          <span id="countdownTM" class="px-3.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-700 whitespace-nowrap">
-            Selesai
-          </span>
-        </div>
-
-      </div>
-    </section>
-
     <!-- TENTANG EVENT & PIALA -->
-    <section id="event" class="py-16 bg-white">
+    <section id="event" class="py-16 bg-slate-50 border-b border-slate-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12">
           <h2 class="text-xs font-bold uppercase tracking-widest text-brand mb-1">Informasi Kompetisi</h2>
-          <p class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Perebutan Trofi Bergengsi</p>
+          <p class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Detail Pelaksanaan & Trofi</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
           
-          <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm flex flex-col justify-between">
             <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
               <i class="fa-solid fa-circle-info text-brand"></i> Detail Pelaksanaan
             </h3>
@@ -542,7 +519,7 @@
             </div>
           </div>
 
-          <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
             <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
               <i class="fa-solid fa-trophy text-amber-500"></i> Penghargaan & Trofi Kejuaraan
             </h3>
@@ -556,7 +533,7 @@
                   <p class="text-xs text-slate-600 mt-0.5">Piala Bergilir Gubernur Jawa Barat & Piala Bupati Kabupaten Bekasi</p>
                 </div>
               </div>
-              <div class="p-4 rounded-xl bg-white border border-slate-200 flex items-start gap-3">
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
                 <span class="w-8 h-8 rounded-lg bg-slate-400 text-white font-black text-sm flex items-center justify-center flex-shrink-0">2</span>
                 <div>
                   <h4 class="text-sm font-bold text-slate-900">JUARA II</h4>
@@ -829,8 +806,103 @@
       { name: "Ka Yoga",  role: "Ketua Pelaksana", phone: "+62 812-7886-7221" }
     ];
 
+    // Data urutan juara resmi berdasarkan bagian FINAL RANK per divisi
+    const FINAL_RANK_DIVISIONS = [
+      {
+        division: "Kindergarten",
+        subtitle: "SoundSport - Kindergarten Final Rank",
+        items: [
+          { rank: 1, performer: "TK Strada Bhakti Wiyata", score: "82.00" },
+          { rank: 2, performer: "TK Al-Irsyad", score: "80.00" },
+          { rank: 3, performer: "TK Kemala Bhayangkari", score: "77.67" },
+          { rank: 4, performer: "TK Darul Adzkia", score: "74.67" },
+          { rank: 5, performer: "TK Al-Ghoni", score: "72.00" }
+        ]
+      },
+      {
+        division: "Elementary",
+        subtitle: "SoundSport - Elementary Final Rank",
+        items: [
+          { rank: 1, performer: "SDN 1 Ciangsana", score: "83.33" },
+          { rank: 2, performer: "MI Baitussalam", score: "82.17" },
+          { rank: 3, performer: "MI Attaqwa 24", score: "80.67" },
+          { rank: 4, performer: "GITA FITRI MI 28", score: "78.67" },
+          { rank: 5, performer: "MI Raudhatul Amal", score: "76.67" },
+          { rank: 6, performer: "Gita Bahana Paranada", score: "76.50" },
+          { rank: 7, performer: "MI Al Ba'lawi", score: "75.33" },
+          { rank: 8, performer: "SDN Jatimulya 11", score: "74.67" },
+          { rank: 9, performer: "SDN Telajung 02", score: "73.00" },
+          { rank: 10, performer: "SDIT Al-Hikmah", score: "71.67" },
+          { rank: 11, performer: "SDN Sukarukun 01", score: "70.50" },
+          { rank: 12, performer: "SDN Sukadami 01", score: "0.00" }
+        ]
+      },
+      {
+        division: "Senior",
+        subtitle: "SoundSport - Senior Final Rank",
+        items: [
+          { rank: 1, performer: "GEMA BAHANA ALMUSLIM", score: "83.00" },
+          { rank: 2, performer: "Swara Harmania MTS At Taqwa 08", score: "82.00" },
+          { rank: 3, performer: "Melodia Gita Bahana", score: "78.33" },
+          { rank: 4, performer: "SMPIT Annida", score: "75.67" },
+          { rank: 5, performer: "Harmony One", score: "75.33" },
+          { rank: 6, performer: "SMP Marsudirini", score: "75.00" },
+          { rank: 7, performer: "GITA BAHANA SWARA JSA", score: "73.33" },
+          { rank: 8, performer: "MTS Rijan Jonggol", score: "71.67" }
+        ]
+      }
+    ];
+
+    function renderFinalRank() {
+      const container = document.getElementById("finalRankGrid");
+      if (!container) return;
+
+      const badgeClass = (rank) => {
+        if (rank === 1) return "bg-amber-500 text-white shadow-sm";
+        if (rank === 2) return "bg-slate-400 text-white";
+        if (rank === 3) return "bg-amber-700 text-white";
+        return "bg-slate-100 text-slate-600";
+      };
+
+      const rowClass = (rank) => {
+        if (rank === 1) return "bg-amber-50/70";
+        if (rank === 2) return "bg-slate-50/80";
+        if (rank === 3) return "bg-orange-50/40";
+        return "bg-white";
+      };
+
+      container.innerHTML = FINAL_RANK_DIVISIONS.map(div => `
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center justify-between pb-3 border-b border-slate-100 mb-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">
+                ${div.division}
+              </span>
+              <p class="text-[11px] text-slate-400 mt-1">${div.subtitle}</p>
+            </div>
+            <span class="text-xs font-bold text-slate-500">${div.items.length} Unit</span>
+          </div>
+
+          <div class="divide-y divide-slate-100">
+            ${div.items.map(item => `
+              <div class="py-2.5 px-2.5 rounded-lg flex items-center justify-between gap-3 ${rowClass(item.rank)}">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-7 h-7 rounded-lg font-black text-xs flex items-center justify-center flex-shrink-0 ${badgeClass(item.rank)}">
+                    #${item.rank}
+                  </span>
+                  <span class="text-xs sm:text-sm font-bold text-slate-900 truncate">${item.performer}</span>
+                </div>
+                <span class="text-xs font-extrabold text-brand font-mono flex-shrink-0">${item.score}</span>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    renderFinalRank();
+
     let CERT_UNITS = [];
-    const EVENT_DATE = new Date(2026, 10, 22, 7, 0, 0).getTime(); // 22 Nov 2026
 
     const digits = p => p.replace(/\D/g, "");
     const waUrl = (phone, text) => "https://wa.me/" + digits(phone) + (text ? "?text=" + encodeURIComponent(text) : "");
@@ -972,34 +1044,6 @@
         </a>
       </div>
     `).join("");
-
-    function updateCountdown() {
-      const now = new Date().getTime();
-      const diffEvent = EVENT_DATE - now;
-      if (diffEvent <= 0) {
-        document.getElementById('days').innerText = "00";
-        document.getElementById('hours').innerText = "00";
-        document.getElementById('minutes').innerText = "00";
-        document.getElementById('seconds').innerText = "00";
-      } else {
-        const d = Math.floor(diffEvent / (1000 * 60 * 60 * 24));
-        const h = Math.floor((diffEvent % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const m = Math.floor((diffEvent % (1000 * 60 * 60)) / (1000 * 60));
-        const s = Math.floor((diffEvent % (1000 * 60)) / 1000);
-
-        document.getElementById('days').innerText = String(d).padStart(2, '0');
-        document.getElementById('hours').innerText = String(h).padStart(2, '0');
-        document.getElementById('minutes').innerText = String(m).padStart(2, '0');
-        document.getElementById('seconds').innerText = String(s).padStart(2, '0');
-      }
-
-      const elTM = document.getElementById("countdownTM");
-      if (elTM) {
-        elTM.innerText = "Selesai";
-      }
-    }
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
 
     const mapDlg = document.getElementById("mapDlg");
     document.getElementById("mapBtn").addEventListener("click", () => mapDlg.showModal());
